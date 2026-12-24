@@ -1,0 +1,1 @@
+{"name":"le-ciel-crerik","version":"1.0.0","private":true,"scripts":{"sync":"cap sync android"},"dependencies":{"@capacitor/android":"^8.7.2","@capacitor/core":"^8.7.2"},"devDependencies":{"@capacitor/cli":"^8.7.2"}}
